@@ -4,6 +4,7 @@ from io import StringIO
 import unittest
 from unittest.mock import Mock, patch
 from urllib.error import HTTPError
+from urllib.parse import unquote_plus
 
 from search import (
     CatalogueError, Client, HTMLTree, ajax_fragment, availability, callback_url,
@@ -105,6 +106,34 @@ class SearchTests(unittest.TestCase):
         self.assertTrue(urls[3].endswith("=branch-fresh"))
         self.assertFalse(any("other-branch" in url for url in urls))
 
+    def test_agnes_search_scopes_query_and_reuses_single_result(self):
+        args = argparse.Namespace(title="liftarens guide", author=None, city=None,
+                                  library="Agnes kulturhus", available=False,
+                                  limit=10, catalogue_only=False)
+        client = Client()
+        url = "https://www.helgebiblioteken.se/results?record=1"
+        client.get = Mock(side_effect=[
+            f"<script>location.replace('{url}');</script>",
+            '<div class="arena-catalogue-detail"><span class="arena-record-id">1</span>'
+            '<div class="arena-detail-title">Liftarens guide till galaxen</div>'
+            '<div class="arena-detail-media"><span class="arena-value">Bok</span></div>'
+            "<script>wicketAjaxGet('https://www.helgebiblioteken.se/results?"
+            "p_p_resource_id=:recordPanel:holdingsPanel::IBehaviorListener:0:')</script></div>",
+            ajax(holding("Bollnäs folkbibliotek", "Inne", "other-city") +
+                 holding("Gävle folkbibliotek", "Inne", "gavle")),
+            ajax(holding("Gävle stadsbibliotek", "Inte inne", "central")),
+            ajax("<div>Totalt: 1 Inne: 0</div>"),
+        ])
+        result = run(args, client)
+        calls = [call.args[0] for call in client.get.call_args_list]
+        self.assertIn("branchId_index:", unquote_plus(calls[0]))
+        self.assertEqual(len(calls), 5)
+        self.assertEqual(calls.count(url), 1)
+        self.assertTrue(calls[3].endswith("=gavle"))
+        self.assertEqual(result["total_catalogue_matches"], 1)
+        self.assertEqual(result["books"][0]["media"], "Bok")
+        self.assertFalse(result["books"][0]["holdings"][0]["available"])
+
     def test_partial_title_without_author_skips_holdings_in_catalogue_mode(self):
         args = argparse.Namespace(title="Station", author=None, city=None, library=None,
                                   available=False, limit=10, catalogue_only=True)
@@ -113,6 +142,7 @@ class SearchTests(unittest.TestCase):
         result = run(args, client)
         self.assertEqual(result["books"][0]["title"], "Station elva")
         self.assertNotIn("author_index", result["search_url"])
+        self.assertNotIn("branchId_index", result["search_url"])
         self.assertFalse(result["availability_checked"])
         self.assertNotIn("holdings", result["books"][0])
         client.holdings.assert_not_called()

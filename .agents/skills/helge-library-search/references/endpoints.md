@@ -30,6 +30,13 @@ The script recreates this query, escaping Lucene punctuation. Parse
 The `.feedbackPanelINFO` text supplies the total number of matches.
 Follow the returned title URL, preserving query parameters and session.
 
+Selecting Gävle folkbibliotek and Gävle stadsbibliotek in advanced search
+prepends `branchId_index:<escaped agency|organisation|branch> AND` to the
+query. This public filter identifies holdings, not current availability.
+Refresh the identifier from the form if it changes. For one hit the search
+page may contain `location.replace` instead of a list. Extract only the
+HelGe `/results` URL and reuse that detail response for the holdings callback.
+
 ## Availability
 
 1. **GET `/results`**: the search result's title URL loads the edition.

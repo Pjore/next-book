@@ -18,6 +18,10 @@ from urllib.request import HTTPCookieProcessor, Request, build_opener
 import xml.etree.ElementTree as ET
 
 ORIGIN = "https://www.helgebiblioteken.se"
+GAVLE_CENTRAL = {"agnes", "agnes kulturhus", "gavle stadsbibliotek", "gavle bibliotek"}
+# Public advanced-search branch identifier, not a Wicket session index.
+GAVLE_BRANCH = r"ASE100126\|afaa36aa\-df9a\-4cb9\-9c4a\-e860c5efef30\|8e3d68bd\-9d22\-429a\-a34c\-4e20cdf0be28"
+REQUEST_INTERVAL = 10.5
 VOID_TAGS = set("area base br col embed hr img input link meta param source track wbr".split())
 CALLBACK = re.compile(r"wicketAjaxGet\('([^']+)'")
 
@@ -79,9 +83,8 @@ def normalize(value):
 
 
 def library_matches(name, requested):
-    aliases = {"agnes", "agnes kulturhus", "gavle stadsbibliotek", "gavle bibliotek"}
     needle = normalize(requested).strip()
-    if needle in aliases:
+    if needle in GAVLE_CENTRAL:
         return normalize(name) == "gavle stadsbibliotek"
     return needle in normalize(name)
 
@@ -99,15 +102,33 @@ def search_query(title, author):
     return " AND ".join(clauses)
 
 
-def search_url(title, author):
+def search_url(title, author, library=None):
+    query = search_query(title, author)
+    if library and normalize(library) in GAVLE_CENTRAL:
+        query = f"branchId_index:{GAVLE_BRANCH} AND {query}"
     return ORIGIN + "/search?" + urlencode({
         "p_p_id": "searchResult_WAR_arenaportlet",
         "p_p_lifecycle": "1",
         "p_p_state": "normal",
-        "p_r_p_arena_urn:arena_search_query": search_query(title, author),
+        "p_r_p_arena_urn:arena_search_query": query,
         "p_r_p_arena_urn:arena_search_type": "solr",
         "p_r_p_arena_urn:arena_sort_advice": "field=Relevance&direction=Descending",
     })
+
+
+def edition(record, prefix, url):
+    record_id = field(record, "arena-record-id")
+    title = field(record, prefix + "title")
+    if not title or not record_id or not url:
+        raise CatalogueError("Catalogue record is missing its title, URL or ID.")
+    return {
+        "record_id": record_id, "title": title,
+        "author": field(record, prefix + "author"),
+        "year": field(record, prefix + "year"),
+        "language": field(record, prefix + "language"),
+        "media": field(record, prefix + "media"),
+        "url": urljoin(ORIGIN, url),
+    }
 
 
 def parse_search(source):
@@ -116,17 +137,7 @@ def parse_search(source):
     for record in by_class(root, "arena-record"):
         titles = by_class(record, "arena-record-title")
         links = list(titles[0].iter("a")) if titles else []
-        record_id = field(record, "arena-record-id")
-        if not links or not record_id:
-            raise CatalogueError("Search record is missing its title, URL or ID.")
-        records.append({
-            "record_id": record_id, "title": text(links[0]),
-            "author": field(record, "arena-record-author"),
-            "year": field(record, "arena-record-year"),
-            "language": field(record, "arena-record-language"),
-            "media": field(record, "arena-record-media"),
-            "url": urljoin(ORIGIN, links[0].get("href", "")),
-        })
+        records.append(edition(record, "arena-record-", links[0].get("href") if links else None))
     feedback = " ".join(text(n) for n in by_class(root, "feedbackPanelINFO"))
     match = re.search(r"gav\s+([\d\s]+)\s+tr[äa]ff(?:ar)?\b", feedback)
     if not match:
@@ -200,7 +211,7 @@ class Client:
             headers["Wicket-Ajax"] = "true"
         for attempt in range(3):
             if self.last_request is not None:
-                time.sleep(max(0, 1 - (time.monotonic() - self.last_request)))
+                time.sleep(max(0, REQUEST_INTERVAL - (time.monotonic() - self.last_request)))
             self.last_request = time.monotonic()
             try:
                 with self.opener.open(Request(url, headers=headers), timeout=30) as response:
@@ -227,8 +238,9 @@ class Client:
     def expand(self, node):
         return ajax_fragment(self.get(callback_url(node), ajax=True))
 
-    def holdings(self, record_url, city, library):
-        source = self.get(record_url)
+    def holdings(self, record_url, city, library, source=None):
+        if source is None:
+            source = self.get(record_url)
         root = HTMLTree(source).root
         if not holding_links(root):
             urls = [unescape(match[1]) for match in CALLBACK.finditer(source)]
@@ -263,12 +275,26 @@ class Client:
 
 
 def run(args, client):
-    url = search_url(args.title, args.author)
-    records, total = parse_search(client.get(url))
+    url = search_url(args.title, args.author, args.library)
+    source = client.get(url)
+    redirect = re.search(r"location\.replace\('(" + re.escape(ORIGIN) + r"/results\?[^']+)'\)", source)
+    detail = None
+    if redirect:
+        record_url = unescape(redirect[1])
+        detail = client.get(record_url)
+        panels = by_class(HTMLTree(detail).root, "arena-catalogue-detail")
+        if len(panels) != 1:
+            raise CatalogueError("Expected one catalogue detail after search redirect.")
+        records, total = [edition(panels[0], "arena-detail-", record_url)], 1
+    else:
+        records, total = parse_search(source)
     selected = records[:args.limit]
     if not args.catalogue_only:
+        city = args.city
+        if not city and args.library and normalize(args.library) in GAVLE_CENTRAL:
+            city = "Gävle"
         for record in selected:
-            record["holdings"] = client.holdings(record["url"], args.city, args.library)
+            record["holdings"] = client.holdings(record["url"], city, args.library, detail)
             if args.available:
                 record["holdings"] = [h for h in record["holdings"] if h["available"] is True]
     if args.city or args.library or args.available:

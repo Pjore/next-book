@@ -32,6 +32,8 @@ python3 .agents/skills/helge-library-search/scripts/search.py \
 - `--library` matches a case/accent-insensitive branch substring.
   Agnes / Agnes kulturhus and Gävle stadsbibliotek resolve to the catalogue
   branch **Gävle stadsbibliotek**, not every library in Gävle.
+  These aliases filter at search time, so match counts and `--limit` apply
+  to that branch. Other substrings are filtered after the catalogue search.
 - Add `--available` to return only branches marked **Inne**.
 - `--limit N` bounds inspected records (default 10, range 1-50). Only the
   first result page is inspected. Always report `truncated: true` as a partial
@@ -50,7 +52,7 @@ Unknown statuses produce `available: null`; do not call them available.
 An empty complete result means no matching catalogue records/holdings under
 these filters, not that the work does not exist.
 Errors go to stderr with a nonzero exit status, never as empty success JSON.
-Requests are serial and paced; HTTP 429 retries honor `Retry-After` (up to
+Requests are serial and spaced 10.5 seconds apart; HTTP 429 retries honor `Retry-After` (up to
 60 seconds per wait, two retries per request), with diagnostics on stderr.
 Do not reserve books or access a patron account.
 

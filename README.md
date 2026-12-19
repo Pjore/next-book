@@ -70,6 +70,10 @@ For a quick partial title search without an author or availability requests:
 python3 .agents/skills/helge-library-search/scripts/search.py --title "liftarens guide" --catalogue-only
 ```
 
+For live availability at Agnes kulturhus, use `--library "Agnes kulturhus"`
+instead of `--catalogue-only`. The catalogue filters editions by branch
+before applying the result limit. The script checks only Gävle holdings.
+
 By default the script returns JSON with edition metadata, branch status, copy counts and shelf
 details. Searches are bounded to the first result page; check the `truncated`
 flag before concluding there are no matches. See the skill for filters,
