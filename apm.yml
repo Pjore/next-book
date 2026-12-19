@@ -1,0 +1,26 @@
+name: template-apm
+version: 0.1.0
+description: Agent-driven development starter managed by APM
+license: MIT
+
+# agent-skills deploys skills only to .agents/skills/, which Copilot, Pi and
+# other harnesses read. Add harness targets only when a project needs them.
+targets:
+  - agent-skills
+
+dependencies:
+  apm:
+    - microsoft/apm/packages/apm-guide
+    - Pjore/skills/.agents/skills/agent-tools
+    - Pjore/skills/.agents/skills/credential-security
+    - Pjore/skills/.agents/skills/branch-and-pr
+    - Pjore/skills/.agents/skills/commit-work
+    - Pjore/skills/.agents/skills/clean-architecture-dry
+    - Pjore/skills/.agents/skills/agent-browser
+    - Pjore/skills/.agents/skills/frontend-design
+    - Pjore/skills/.agents/skills/grilling
+    - vercel-labs/agent-skills/skills/web-design-guidelines
+    - mattpocock/skills/skills/engineering/domain-modeling
+    - mattpocock/skills/skills/engineering/grill-with-docs
+    - mattpocock/skills/skills/productivity/grill-me
+  mcp: []

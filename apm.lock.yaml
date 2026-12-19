@@ -1,0 +1,1050 @@
+lockfile_version: '4'
+apm_version: 0.39.4
+manifest_targets:
+- agent-skills
+dependencies:
+- repo_url: mattpocock/skills
+  name: domain-modeling
+  host: github.com
+  resolved_commit: 58af1d77d729302e277e034758973e42561a63f8
+  version: unknown
+  virtual_path: skills/engineering/domain-modeling
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/domain-modeling
+  - .agents/skills/domain-modeling/ADR-FORMAT.md
+  - .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
+  - .agents/skills/domain-modeling/LICENSE
+  - .agents/skills/domain-modeling/SKILL.md
+  - .agents/skills/domain-modeling/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/domain-modeling/ADR-FORMAT.md: sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4
+    .agents/skills/domain-modeling/GLOSSARY-FORMAT.md: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
+    .agents/skills/domain-modeling/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/domain-modeling/SKILL.md: sha256:7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3
+    .agents/skills/domain-modeling/agents/openai.yaml: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+  content_hash: sha256:e36432074050a633a70ecdf311e17ea21d9fde628f58246b3694ecfe04711e84
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mattpocock/skills
+  name: grill-with-docs
+  host: github.com
+  resolved_commit: 58af1d77d729302e277e034758973e42561a63f8
+  version: unknown
+  virtual_path: skills/engineering/grill-with-docs
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grill-with-docs
+  - .agents/skills/grill-with-docs/LICENSE
+  - .agents/skills/grill-with-docs/SKILL.md
+  - .agents/skills/grill-with-docs/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/grill-with-docs/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grill-with-docs/SKILL.md: sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe
+    .agents/skills/grill-with-docs/agents/openai.yaml: sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9
+  content_hash: sha256:8973c3d9463fc9dd708adc36a0f97b01aab4ae7d6a0217c2aa0f0a7ef206b83c
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: mattpocock/skills
+  name: grill-me
+  host: github.com
+  resolved_commit: 58af1d77d729302e277e034758973e42561a63f8
+  version: unknown
+  virtual_path: skills/productivity/grill-me
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grill-me
+  - .agents/skills/grill-me/LICENSE
+  - .agents/skills/grill-me/SKILL.md
+  - .agents/skills/grill-me/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/grill-me/LICENSE: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+    .agents/skills/grill-me/SKILL.md: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+    .agents/skills/grill-me/agents/openai.yaml: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+  content_hash: sha256:eb2880386e9259f4ca51167f518c81cea969850d8f45bd8f79f579dcbbad902e
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: microsoft/apm
+  name: apm-guide
+  host: github.com
+  resolved_commit: 641743fbcca5d820c76b140c2317a0970650a1a4
+  version: 1.0.0
+  virtual_path: packages/apm-guide
+  is_virtual: true
+  package_type: apm_package
+  deployed_files:
+  - .agents/skills/apm-usage
+  - .agents/skills/apm-usage/LICENSE
+  - .agents/skills/apm-usage/SKILL.md
+  - .agents/skills/apm-usage/authentication.md
+  - .agents/skills/apm-usage/commands.md
+  - .agents/skills/apm-usage/dependencies.md
+  - .agents/skills/apm-usage/governance.md
+  - .agents/skills/apm-usage/installation.md
+  - .agents/skills/apm-usage/package-authoring.md
+  - .agents/skills/apm-usage/troubleshooting.md
+  - .agents/skills/apm-usage/workflow.md
+  deployed_file_hashes:
+    .agents/skills/apm-usage/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/apm-usage/SKILL.md: sha256:ea6d9154469f0a482f5dbfa84e7cee83683653fb62735f566cb51bcb44afade7
+    .agents/skills/apm-usage/authentication.md: sha256:4711e131ce7b54b8e110a41b3722803f1ede2c0f778a166bb5c9a7937bea2834
+    .agents/skills/apm-usage/commands.md: sha256:971a4551e99c88303f2617c4085be9ce58426189fa24f44559133df126325151
+    .agents/skills/apm-usage/dependencies.md: sha256:76043149faca19cbedda41dc51ea39ec9f6c65e1730526e37f5eb8410229fa3c
+    .agents/skills/apm-usage/governance.md: sha256:1691a749bc3afdcdcb8e0a1df5783e44038381bcb682d67cc38e60a7943f56c6
+    .agents/skills/apm-usage/installation.md: sha256:a8d33ceeb41626d809ed07e0cdd16ba74f0510b5842bab64b7f6dc3e3fdb1057
+    .agents/skills/apm-usage/package-authoring.md: sha256:bb0788b29642b5a5063b9915074835841664ef0b236f11d603873d92dac8678e
+    .agents/skills/apm-usage/troubleshooting.md: sha256:8ccdb12268da67f484706f825f7b5ae8fdb9bc9960defdf4212093d480b36313
+    .agents/skills/apm-usage/workflow.md: sha256:3fd38f78fe8efdd085fe7d82b3f7117c3cb065bf1a722bfa82ee348b7f25cc23
+  content_hash: sha256:816878f4fef0a4613e6cd591cf9be2be5ec78d1158aa5155dd862b45c8a49957
+  declared_license: Apache-2.0
+  carried_licenses:
+  - path: .apm/skills/apm-usage/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: agent-browser
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/agent-browser
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/agent-browser
+  - .agents/skills/agent-browser/LICENSE
+  - .agents/skills/agent-browser/SKILL.md
+  - .agents/skills/agent-browser/references/authentication.md
+  - .agents/skills/agent-browser/references/browser-tool-comparison.md
+  - .agents/skills/agent-browser/references/commands.md
+  - .agents/skills/agent-browser/references/installation.md
+  - .agents/skills/agent-browser/references/live-auth.md
+  - .agents/skills/agent-browser/references/proxy-support.md
+  - .agents/skills/agent-browser/references/session-management.md
+  - .agents/skills/agent-browser/references/snapshot-refs.md
+  - .agents/skills/agent-browser/references/testing-patterns.md
+  - .agents/skills/agent-browser/references/video-recording.md
+  - .agents/skills/agent-browser/references/vscode-fallback.md
+  - .agents/skills/agent-browser/scripts/with-loopback-permission.mjs
+  - .agents/skills/agent-browser/scripts/with-loopback-permission.test.mjs
+  - .agents/skills/agent-browser/templates/authenticated-session.sh
+  - .agents/skills/agent-browser/templates/capture-workflow.sh
+  - .agents/skills/agent-browser/templates/form-automation.sh
+  deployed_file_hashes:
+    .agents/skills/agent-browser/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/agent-browser/SKILL.md: sha256:5d35e4e63049cf23289bf06b713c88fcebc07ec73229ff91567d3b1e5805bc54
+    .agents/skills/agent-browser/references/authentication.md: sha256:cd56ddc957da3705a2dd2b6956c36a41d0366543f645d2ef1b309dcdee5cdd0e
+    .agents/skills/agent-browser/references/browser-tool-comparison.md: sha256:59263c485d679abbf4933701c1fba8f2a0bb346717782b44f7a97476b7fa0756
+    .agents/skills/agent-browser/references/commands.md: sha256:3e5e521a1e6fdd7c0304333883b16859f83b2149bed70ede10464e534c9e4740
+    .agents/skills/agent-browser/references/installation.md: sha256:602d10d6398937f37a71e21355302cb28a36bc4c2addee5fb2c61360dcb00c14
+    .agents/skills/agent-browser/references/live-auth.md: sha256:1245c0f5891c8ba5d7fb77596a78baa5d558570801d3804990f6d1ac2d7561a8
+    .agents/skills/agent-browser/references/proxy-support.md: sha256:4620b5b49ea05f7439c967bf3396ea4d883e0c2313aba1b3494cdc2a6839d14d
+    .agents/skills/agent-browser/references/session-management.md: sha256:2ce531bf105aaf827a907a4e255e00321eef5994ca0e21e41c28489c0a8efebb
+    .agents/skills/agent-browser/references/snapshot-refs.md: sha256:6a9fda02203cff88c4bce0c1834fc9e492c03fa75cef0fc2800e28b92f4e1133
+    .agents/skills/agent-browser/references/testing-patterns.md: sha256:f8d1e72ee88dd4e79b7133abd7f6d8357e3dba3f8e636ae66dd56934a61e8377
+    .agents/skills/agent-browser/references/video-recording.md: sha256:90e3fb6860bd588832253a9a3906b8913dfc557b52387dbeaa0144929f4129aa
+    .agents/skills/agent-browser/references/vscode-fallback.md: sha256:d439789e8416d619f2ac2b2452b3725579af95f5ca825297a8849f7120856701
+    .agents/skills/agent-browser/scripts/with-loopback-permission.mjs: sha256:94f178f0ea7d1a0372c1cd0c6e27f91acf3a2e7189dea7094c576a07fdb602c4
+    .agents/skills/agent-browser/scripts/with-loopback-permission.test.mjs: sha256:439c5e9837bcc6aa357112273e77e55560098ae721192f779e4453435e2ea67c
+    .agents/skills/agent-browser/templates/authenticated-session.sh: sha256:167b7d5b4acd18c34f90b69a7aaeab0b4bab4e96728a021d756351215c483300
+    .agents/skills/agent-browser/templates/capture-workflow.sh: sha256:bf3f3a2f8413773891d9fa400d2a2fddf6d73ffc7a9b2fa00f797f944171c3d5
+    .agents/skills/agent-browser/templates/form-automation.sh: sha256:b86836986d339f736b15ca78cf3d566e845a6293ae25a5b00aa520b837572650
+  content_hash: sha256:a7a70bc1f204720ee625912602b51572a242430fda5c40125365cb552ddbe4af
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: agent-tools
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/agent-tools
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/agent-tools
+  - .agents/skills/agent-tools/LICENSE
+  - .agents/skills/agent-tools/SKILL.md
+  - .agents/skills/agent-tools/references/AGENTS-FORMAT.md
+  - .agents/skills/agent-tools/references/SKILL-FORMAT.md
+  deployed_file_hashes:
+    .agents/skills/agent-tools/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/agent-tools/SKILL.md: sha256:1c468a558870fbcd7d2cd61fc96b3d83403e850376da1afe89197db2f7a11a46
+    .agents/skills/agent-tools/references/AGENTS-FORMAT.md: sha256:a075390caf9143720c8a8ec1b6e9fdcb96c09077b535da5de65d83a53c183e84
+    .agents/skills/agent-tools/references/SKILL-FORMAT.md: sha256:3435919ec311ad41d68ff4d0c218c149e09818f4dbdd3ff33f1ee2aed1b9aea1
+  content_hash: sha256:00df60f2ea8cae3d140ba26fb77283a3cb4938db80ac15c35054c55df87cf766
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: branch-and-pr
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/branch-and-pr
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/branch-and-pr
+  - .agents/skills/branch-and-pr/LICENSE
+  - .agents/skills/branch-and-pr/SKILL.md
+  - .agents/skills/branch-and-pr/references/github-auth.md
+  - .agents/skills/branch-and-pr/references/review-feedback.md
+  - .agents/skills/branch-and-pr/references/stacked-prs.md
+  - .agents/skills/branch-and-pr/references/ui-screenshots.md
+  - .agents/skills/branch-and-pr/references/worktree-isolation.md
+  - .agents/skills/branch-and-pr/templates/pull_request_template.md
+  deployed_file_hashes:
+    .agents/skills/branch-and-pr/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/branch-and-pr/SKILL.md: sha256:bd58d555fc63d9c9cdb49590bbd4244e9f6649a3b2d74dced4a1553cb4e3cb93
+    .agents/skills/branch-and-pr/references/github-auth.md: sha256:cda4e56dac1faa46e7cf66c52c12dd57a5b846845ea784ef86378cc6064da077
+    .agents/skills/branch-and-pr/references/review-feedback.md: sha256:a35839874d19956aae047161134f833c399049d3094bbcbbf4d0fca9620741da
+    .agents/skills/branch-and-pr/references/stacked-prs.md: sha256:3aa90f0471d0371b7d243f733f1df219ecdda90f935ea81258fc7029ac6c5d48
+    .agents/skills/branch-and-pr/references/ui-screenshots.md: sha256:e2e5551fe48e43344903012fdb8222bd5fb8f7559608153445efe156892c8fc4
+    .agents/skills/branch-and-pr/references/worktree-isolation.md: sha256:7546bb88bb7b1607f357d74ac0e217850a6ef49b1a74a1ace2fddcf5ebef4a0d
+    .agents/skills/branch-and-pr/templates/pull_request_template.md: sha256:c133bc8ecaadaaf060383383f09b6760cfd901e7df7ba782a0d7c400a94a8ca2
+  content_hash: sha256:3aafc9cf7dc39b27517d3e6f2e2373385fbe640c1452a0ec86c05e3b519d4939
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: clean-architecture-dry
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/clean-architecture-dry
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/clean-architecture-dry
+  - .agents/skills/clean-architecture-dry/LICENSE
+  - .agents/skills/clean-architecture-dry/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/clean-architecture-dry/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/clean-architecture-dry/SKILL.md: sha256:1fc8d43ef4045f137505888df9b14a2815d11a0d852601aaefc273a6ccd283db
+  content_hash: sha256:11bc40830f59ed727bdea669f6ec2b6f7f399956fd0c08f36a7bd53c8633806d
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: commit-work
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/commit-work
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/commit-work
+  - .agents/skills/commit-work/LICENSE
+  - .agents/skills/commit-work/SKILL.md
+  - .agents/skills/commit-work/references/commit-message-template.md
+  deployed_file_hashes:
+    .agents/skills/commit-work/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/commit-work/SKILL.md: sha256:7ea849aad6ec28f1fde4bb8a56e672f8cdd2004f20247334db10e19de86d85d2
+    .agents/skills/commit-work/references/commit-message-template.md: sha256:2a37c8127bb7174d35def49ee658b9408c516a5b58004735b7c58a874f7f0135
+  content_hash: sha256:0ccbd6dbc629b9fc4bcf58c6d75079bd196779f42ca946d99755bf4c3bcaf2f2
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: credential-security
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/credential-security
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/credential-security
+  - .agents/skills/credential-security/LICENSE
+  - .agents/skills/credential-security/SKILL.md
+  - .agents/skills/credential-security/scripts/load-credentials.sh
+  deployed_file_hashes:
+    .agents/skills/credential-security/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/credential-security/SKILL.md: sha256:845a2baf511025bcaac5a914a303274d1e7573bd31d856ddc6fe121bab45d194
+    .agents/skills/credential-security/scripts/load-credentials.sh: sha256:13bb6f12a88b8105dfed4d2f84cca314223400eab75bad5d3b6e769e0747df64
+  content_hash: sha256:12da8aefd91094bcf09979bfc99efbe058567b1c367a97e887b320b52a2e2510
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: frontend-design
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/frontend-design
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/frontend-design
+  - .agents/skills/frontend-design/LICENSE.txt
+  - .agents/skills/frontend-design/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/frontend-design/LICENSE.txt: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+    .agents/skills/frontend-design/SKILL.md: sha256:b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0
+  content_hash: sha256:39b2f263f528fd569a788007ec5a4a9838af81154f55d7699875242b874886ba
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: grilling
+  host: github.com
+  resolved_commit: 17ce291d2aafa4d73ee5e121a95aad7ac62d33a5
+  version: unknown
+  virtual_path: .agents/skills/grilling
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/grilling
+  - .agents/skills/grilling/LICENSE
+  - .agents/skills/grilling/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/grilling/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/grilling/SKILL.md: sha256:73eb9f8523dc5ca164a7f4ea6c2433948985aef8b09f73586d55e65585e64d89
+  content_hash: sha256:b6ec77239dd39d8b70202d19d47627a751c3e70a410f07649820c76e62f5eaea
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: vercel-labs/agent-skills
+  name: web-design-guidelines
+  host: github.com
+  resolved_commit: 5a37a6329fbad3666c3207392a6a7c0110e92efb
+  version: unknown
+  virtual_path: skills/web-design-guidelines
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/web-design-guidelines
+  - .agents/skills/web-design-guidelines/SKILL.md
+  - .agents/skills/web-design-guidelines/references/command.md
+  deployed_file_hashes:
+    .agents/skills/web-design-guidelines/SKILL.md: sha256:360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070
+    .agents/skills/web-design-guidelines/references/command.md: sha256:d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234
+  content_hash: sha256:31367f892daf8ff0601d34f5aa31c01b01a16a364591775e33d4c3342d30b999
+deployments:
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:5d35e4e63049cf23289bf06b713c88fcebc07ec73229ff91567d3b1e5805bc54
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/authentication.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:cd56ddc957da3705a2dd2b6956c36a41d0366543f645d2ef1b309dcdee5cdd0e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/browser-tool-comparison.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:59263c485d679abbf4933701c1fba8f2a0bb346717782b44f7a97476b7fa0756
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/commands.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:3e5e521a1e6fdd7c0304333883b16859f83b2149bed70ede10464e534c9e4740
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/installation.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:602d10d6398937f37a71e21355302cb28a36bc4c2addee5fb2c61360dcb00c14
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/live-auth.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:1245c0f5891c8ba5d7fb77596a78baa5d558570801d3804990f6d1ac2d7561a8
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/proxy-support.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:4620b5b49ea05f7439c967bf3396ea4d883e0c2313aba1b3494cdc2a6839d14d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/session-management.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:2ce531bf105aaf827a907a4e255e00321eef5994ca0e21e41c28489c0a8efebb
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/snapshot-refs.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:6a9fda02203cff88c4bce0c1834fc9e492c03fa75cef0fc2800e28b92f4e1133
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/testing-patterns.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:f8d1e72ee88dd4e79b7133abd7f6d8357e3dba3f8e636ae66dd56934a61e8377
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/video-recording.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:90e3fb6860bd588832253a9a3906b8913dfc557b52387dbeaa0144929f4129aa
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/references/vscode-fallback.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:d439789e8416d619f2ac2b2452b3725579af95f5ca825297a8849f7120856701
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/scripts/with-loopback-permission.mjs
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:94f178f0ea7d1a0372c1cd0c6e27f91acf3a2e7189dea7094c576a07fdb602c4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/scripts/with-loopback-permission.test.mjs
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:439c5e9837bcc6aa357112273e77e55560098ae721192f779e4453435e2ea67c
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/templates/authenticated-session.sh
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:167b7d5b4acd18c34f90b69a7aaeab0b4bab4e96728a021d756351215c483300
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/templates/capture-workflow.sh
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:bf3f3a2f8413773891d9fa400d2a2fddf6d73ffc7a9b2fa00f797f944171c3d5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-browser/templates/form-automation.sh
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-browser
+  active_owner: pjore/skills/.agents/skills/agent-browser
+  content_hash: sha256:b86836986d339f736b15ca78cf3d566e845a6293ae25a5b00aa520b837572650
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-tools
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-tools
+  active_owner: pjore/skills/.agents/skills/agent-tools
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-tools/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-tools
+  active_owner: pjore/skills/.agents/skills/agent-tools
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-tools/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-tools
+  active_owner: pjore/skills/.agents/skills/agent-tools
+  content_hash: sha256:1c468a558870fbcd7d2cd61fc96b3d83403e850376da1afe89197db2f7a11a46
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-tools/references/AGENTS-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-tools
+  active_owner: pjore/skills/.agents/skills/agent-tools
+  content_hash: sha256:a075390caf9143720c8a8ec1b6e9fdcb96c09077b535da5de65d83a53c183e84
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/agent-tools/references/SKILL-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/agent-tools
+  active_owner: pjore/skills/.agents/skills/agent-tools
+  content_hash: sha256:3435919ec311ad41d68ff4d0c218c149e09818f4dbdd3ff33f1ee2aed1b9aea1
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:ea6d9154469f0a482f5dbfa84e7cee83683653fb62735f566cb51bcb44afade7
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/authentication.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:4711e131ce7b54b8e110a41b3722803f1ede2c0f778a166bb5c9a7937bea2834
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/commands.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:971a4551e99c88303f2617c4085be9ce58426189fa24f44559133df126325151
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/dependencies.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:76043149faca19cbedda41dc51ea39ec9f6c65e1730526e37f5eb8410229fa3c
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/governance.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:1691a749bc3afdcdcb8e0a1df5783e44038381bcb682d67cc38e60a7943f56c6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/installation.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:a8d33ceeb41626d809ed07e0cdd16ba74f0510b5842bab64b7f6dc3e3fdb1057
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/package-authoring.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:bb0788b29642b5a5063b9915074835841664ef0b236f11d603873d92dac8678e
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/troubleshooting.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:8ccdb12268da67f484706f825f7b5ae8fdb9bc9960defdf4212093d480b36313
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/apm-usage/workflow.md
+  runtime: null
+  scope: project
+  owners:
+  - microsoft/apm/packages/apm-guide
+  active_owner: microsoft/apm/packages/apm-guide
+  content_hash: sha256:3fd38f78fe8efdd085fe7d82b3f7117c3cb065bf1a722bfa82ee348b7f25cc23
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:bd58d555fc63d9c9cdb49590bbd4244e9f6649a3b2d74dced4a1553cb4e3cb93
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/references/github-auth.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:cda4e56dac1faa46e7cf66c52c12dd57a5b846845ea784ef86378cc6064da077
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/references/review-feedback.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:a35839874d19956aae047161134f833c399049d3094bbcbbf4d0fca9620741da
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/references/stacked-prs.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:3aa90f0471d0371b7d243f733f1df219ecdda90f935ea81258fc7029ac6c5d48
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/references/ui-screenshots.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:e2e5551fe48e43344903012fdb8222bd5fb8f7559608153445efe156892c8fc4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/references/worktree-isolation.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:7546bb88bb7b1607f357d74ac0e217850a6ef49b1a74a1ace2fddcf5ebef4a0d
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/branch-and-pr/templates/pull_request_template.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/branch-and-pr
+  active_owner: pjore/skills/.agents/skills/branch-and-pr
+  content_hash: sha256:c133bc8ecaadaaf060383383f09b6760cfd901e7df7ba782a0d7c400a94a8ca2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/clean-architecture-dry
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/clean-architecture-dry
+  active_owner: pjore/skills/.agents/skills/clean-architecture-dry
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/clean-architecture-dry/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/clean-architecture-dry
+  active_owner: pjore/skills/.agents/skills/clean-architecture-dry
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/clean-architecture-dry/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/clean-architecture-dry
+  active_owner: pjore/skills/.agents/skills/clean-architecture-dry
+  content_hash: sha256:1fc8d43ef4045f137505888df9b14a2815d11a0d852601aaefc273a6ccd283db
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit-work
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/commit-work
+  active_owner: pjore/skills/.agents/skills/commit-work
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit-work/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/commit-work
+  active_owner: pjore/skills/.agents/skills/commit-work
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit-work/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/commit-work
+  active_owner: pjore/skills/.agents/skills/commit-work
+  content_hash: sha256:7ea849aad6ec28f1fde4bb8a56e672f8cdd2004f20247334db10e19de86d85d2
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/commit-work/references/commit-message-template.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/commit-work
+  active_owner: pjore/skills/.agents/skills/commit-work
+  content_hash: sha256:2a37c8127bb7174d35def49ee658b9408c516a5b58004735b7c58a874f7f0135
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/credential-security
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/credential-security
+  active_owner: pjore/skills/.agents/skills/credential-security
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/credential-security/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/credential-security
+  active_owner: pjore/skills/.agents/skills/credential-security
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/credential-security/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/credential-security
+  active_owner: pjore/skills/.agents/skills/credential-security
+  content_hash: sha256:845a2baf511025bcaac5a914a303274d1e7573bd31d856ddc6fe121bab45d194
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/credential-security/scripts/load-credentials.sh
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/credential-security
+  active_owner: pjore/skills/.agents/skills/credential-security
+  content_hash: sha256:13bb6f12a88b8105dfed4d2f84cca314223400eab75bad5d3b6e769e0747df64
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/ADR-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:76f8be226ec34c6dbc298f6cdecade75f012b30001ff13cf0ca3a620761656b4
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/GLOSSARY-FORMAT.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/domain-modeling/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/domain-modeling
+  active_owner: mattpocock/skills/skills/engineering/domain-modeling
+  content_hash: sha256:f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/frontend-design
+  active_owner: pjore/skills/.agents/skills/frontend-design
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design/LICENSE.txt
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/frontend-design
+  active_owner: pjore/skills/.agents/skills/frontend-design
+  content_hash: sha256:0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/frontend-design/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/frontend-design
+  active_owner: pjore/skills/.agents/skills/frontend-design
+  content_hash: sha256:b81e2ff87ed8fa4d6c377ccb127a7254c9e6a77e3ae94f21e6b514f7bb2945a0
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-me
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-me/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-me/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-me/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/productivity/grill-me
+  active_owner: mattpocock/skills/skills/productivity/grill-me
+  content_hash: sha256:c061e39c3e0f9d865fb1b97556d485704af2a8a58f4b8221a8917a5c2074a32b
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-with-docs
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/grill-with-docs
+  active_owner: mattpocock/skills/skills/engineering/grill-with-docs
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-with-docs/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/grill-with-docs
+  active_owner: mattpocock/skills/skills/engineering/grill-with-docs
+  content_hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-with-docs/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/grill-with-docs
+  active_owner: mattpocock/skills/skills/engineering/grill-with-docs
+  content_hash: sha256:7de372c13488f1ee96cc11cd8907b56b6809cc93eef776eeddd37de6b6cbe3fe
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grill-with-docs/agents/openai.yaml
+  runtime: null
+  scope: project
+  owners:
+  - mattpocock/skills/skills/engineering/grill-with-docs
+  active_owner: mattpocock/skills/skills/engineering/grill-with-docs
+  content_hash: sha256:94cd0ab161fb468a836349f5ed482ba58ce8e709a05c57ce533d739dbd35cca9
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/grilling
+  active_owner: pjore/skills/.agents/skills/grilling
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/grilling
+  active_owner: pjore/skills/.agents/skills/grilling
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/grilling/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/grilling
+  active_owner: pjore/skills/.agents/skills/grilling
+  content_hash: sha256:73eb9f8523dc5ca164a7f4ea6c2433948985aef8b09f73586d55e65585e64d89
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/web-design-guidelines
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-skills/skills/web-design-guidelines
+  active_owner: vercel-labs/agent-skills/skills/web-design-guidelines
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/web-design-guidelines/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-skills/skills/web-design-guidelines
+  active_owner: vercel-labs/agent-skills/skills/web-design-guidelines
+  content_hash: sha256:360b1240acfffa95e76373db9f837a1f28aba8f6d4c361e3d588be0eaefaa070
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/web-design-guidelines/references/command.md
+  runtime: null
+  scope: project
+  owners:
+  - vercel-labs/agent-skills/skills/web-design-guidelines
+  active_owner: vercel-labs/agent-skills/skills/web-design-guidelines
+  content_hash: sha256:d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234
