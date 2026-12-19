@@ -51,6 +51,30 @@ deployed only to `.agents/skills/`:
 Outside the container, install APM with `curl -sSL https://aka.ms/apm-unix | sh`
 and run `apm install`.
 
+### Project library search
+
+The project-only [helge-library-search skill](.agents/skills/helge-library-search/SKILL.md)
+searches the public HelGe catalogue by title/author and retrieves live
+availability by municipality and branch, including Agnes kulturhus
+(catalogue name: Gävle stadsbibliotek). It uses Python 3.10+ with no packages
+or login required:
+
+```bash
+python3 .agents/skills/helge-library-search/scripts/search.py \
+  --title "Station elva" --city "Gävle" --library "Agnes kulturhus"
+```
+
+For a quick partial title search without an author or availability requests:
+
+```bash
+python3 .agents/skills/helge-library-search/scripts/search.py --title "liftarens guide" --catalogue-only
+```
+
+By default the script returns JSON with edition metadata, branch status, copy counts and shelf
+details. Searches are bounded to the first result page; check the `truncated`
+flag before concluding there are no matches. See the skill for filters,
+endpoint documentation and tests. This local skill is not an APM dependency.
+
 ## License
 
 [MIT](LICENSE)
