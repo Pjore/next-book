@@ -1,5 +1,5 @@
 lockfile_version: '4'
-apm_version: 0.39.4
+apm_version: 1.0.0
 manifest_targets:
 - agent-skills
 dependencies:
@@ -325,6 +325,27 @@ dependencies:
     .agents/skills/grilling/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
     .agents/skills/grilling/SKILL.md: sha256:73eb9f8523dc5ca164a7f4ea6c2433948985aef8b09f73586d55e65585e64d89
   content_hash: sha256:b6ec77239dd39d8b70202d19d47627a751c3e70a410f07649820c76e62f5eaea
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- repo_url: pjore/skills
+  materialization_repo_url: Pjore/skills
+  name: orchestrate-sessions
+  host: github.com
+  resolved_commit: 2ee38dc81bae5f78f992c162a8e293557eb3212e
+  version: unknown
+  virtual_path: .agents/skills/orchestrate-sessions
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/orchestrate-sessions
+  - .agents/skills/orchestrate-sessions/LICENSE
+  - .agents/skills/orchestrate-sessions/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/orchestrate-sessions/LICENSE: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+    .agents/skills/orchestrate-sessions/SKILL.md: sha256:47fd8af4e046a6af1b45c13021408b12eb868db8530343c233a1c67005717cc9
+  content_hash: sha256:793171f800826ad2675d995666f8f8b65fd48b01b582518bd1b54ed39707e61e
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -1021,6 +1042,33 @@ deployments:
   - pjore/skills/.agents/skills/grilling
   active_owner: pjore/skills/.agents/skills/grilling
   content_hash: sha256:73eb9f8523dc5ca164a7f4ea6c2433948985aef8b09f73586d55e65585e64d89
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orchestrate-sessions
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/orchestrate-sessions
+  active_owner: pjore/skills/.agents/skills/orchestrate-sessions
+  content_hash: null
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orchestrate-sessions/LICENSE
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/orchestrate-sessions
+  active_owner: pjore/skills/.agents/skills/orchestrate-sessions
+  content_hash: sha256:69488557486b1291ed0d16b02c13c1fc45353a3d1d82f071df29a32720b41431
+- kind: project-relative
+  target: agent-skills
+  value: .agents/skills/orchestrate-sessions/SKILL.md
+  runtime: null
+  scope: project
+  owners:
+  - pjore/skills/.agents/skills/orchestrate-sessions
+  active_owner: pjore/skills/.agents/skills/orchestrate-sessions
+  content_hash: sha256:47fd8af4e046a6af1b45c13021408b12eb868db8530343c233a1c67005717cc9
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/web-design-guidelines

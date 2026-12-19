@@ -44,7 +44,7 @@ deployed only to `.agents/skills/`:
 | Skill | Source |
 | --- | --- |
 | `apm-usage` | `microsoft/apm` |
-| `agent-tools`, `credential-security`, `branch-and-pr`, `commit-work`, `clean-architecture-dry`, `agent-browser`, `frontend-design`, `grilling` | `Pjore/skills` |
+| `agent-tools`, `credential-security`, `branch-and-pr`, `commit-work`, `clean-architecture-dry`, `agent-browser`, `frontend-design`, `grilling`, `orchestrate-sessions` | `Pjore/skills` |
 | `web-design-guidelines` | `vercel-labs/agent-skills` |
 | `domain-modeling`, `grill-with-docs`, `grill-me` | `mattpocock/skills` |
 

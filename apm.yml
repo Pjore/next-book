@@ -23,4 +23,5 @@ dependencies:
     - mattpocock/skills/skills/engineering/domain-modeling
     - mattpocock/skills/skills/engineering/grill-with-docs
     - mattpocock/skills/skills/productivity/grill-me
+    - Pjore/skills/.agents/skills/orchestrate-sessions
   mcp: []
